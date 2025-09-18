@@ -1,0 +1,1 @@
+package com.rssoft.repository;import com.rssoft.model.Person;import org.springframework.data.jpa.repository.JpaRepository;public interface PersonRepository extends JpaRepository<Person,Long>{}
